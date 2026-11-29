@@ -123,7 +123,7 @@ function scheduleEnhancement(): void {
   queueMicrotask(() => {
     scheduled = false;
     void enrichVisibleCards().catch((error: unknown) => {
-      console.debug('[LLM Chat History] conversation card metadata unavailable', error);
+      console.debug('[AIChatRecall] conversation card metadata unavailable', error);
     });
   });
 }

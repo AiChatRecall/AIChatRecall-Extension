@@ -41,7 +41,7 @@ Minimizing the recorder UI never emits a recorder command and therefore cannot c
 When a turn is observed while the conversation is paused/stopped/error:
 
 1. the provider turn may exist in memory because the provider page rendered it;
-2. LLM Chat History does **not** write its text/Markdown into `messages`;
+2. AIChatRecall does **not** write its text/Markdown into `messages`;
 3. if the turn is new or changed compared with the last already-archived version, a deterministic `turn-suppressed` event is written containing only:
    - conversation ID;
    - provider turn ID;

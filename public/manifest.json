@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "LLM Chat History",
+  "name": "AIChatRecall",
   "version": "0.1.0",
-  "description": "Local-first recording and organization for LLM conversations.",
+  "description": "Save, search and revisit your AI conversations with a private, local-first library.",
   "permissions": ["storage"],
   "host_permissions": [
     "https://chatgpt.com/*",
@@ -25,6 +25,6 @@
     }
   ],
   "action": {
-    "default_title": "LLM Chat History"
+    "default_title": "AIChatRecall"
   }
 }

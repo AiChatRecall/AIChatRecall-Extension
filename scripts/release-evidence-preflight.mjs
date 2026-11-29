@@ -123,7 +123,7 @@ function safeReportPath(root, filename) {
 
 function renderMarkdown(session, reportsValidated, visibleActivityTotal) {
   const lines = [
-    '# LLM Chat History v0.1 — Release QA Preflight',
+    '# AIChatRecall v0.1 — Release QA Preflight',
     '',
     `- Candidate commit: \`${session.candidate.commitSha}\``,
     `- Version: \`${session.candidate.version}\``,

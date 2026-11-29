@@ -1,8 +1,10 @@
-# AI Chat History
+# AIChatRecall
 
-AI Chat History is a local-first browser extension for automatically archiving conversations across AI chat providers while keeping users in control of what is recorded, stored, exported, and synced.
+AIChatRecall is a local-first browser extension for saving, searching and revisiting AI conversations. It helps people learn from past chats and continue their work while keeping them in control of what is recorded, stored, exported, and synced.
 
-> Repository note: the code repository is still named `LLM-Chat-History` after its transfer into the `aichathistory` organization. Product policy and cross-repository ownership are canonical in [aichathistory/aichathistory](https://github.com/aichathistory/aichathistory).
+> **Save. Recall. Learn. Grow.**
+
+> Repository note: executable code is maintained in `AiChatRecall/AIChatRecall-Extension`. Product policy and cross-repository ownership are canonical in [AiChatRecall/AIChatRecall](https://github.com/AiChatRecall/AIChatRecall).
 
 ## Product direction
 

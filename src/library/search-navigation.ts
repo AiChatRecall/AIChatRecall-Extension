@@ -194,7 +194,7 @@ function recordSearchProfile(durationMs: number, resultCount: number): void {
     at: new Date().toISOString(),
     itemCount: resultCount
   }).catch((error: unknown) => {
-    console.debug('[LLM Chat History] search performance sample unavailable', error);
+    console.debug('[AIChatRecall] search performance sample unavailable', error);
   });
 }
 
@@ -234,7 +234,7 @@ async function renderSearchResults(): Promise<void> {
     const checkpointCount = results.filter((result) => result.kind === 'checkpoint').length;
     count.textContent = `${results.length} search results · ${records.length} filtered conversations · ${checkpointCount} checkpoints · ${messageCount} turn matches`;
   } catch (error) {
-    console.error('[LLM Chat History] full-text search failed', error);
+    console.error('[AIChatRecall] full-text search failed', error);
     resultPanel.hidden = false;
     list.hidden = true;
     const empty = document.createElement('div');

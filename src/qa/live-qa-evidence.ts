@@ -268,7 +268,7 @@ export function evaluateLiveQaEvidence(
 
 export function renderLiveQaEvidenceMarkdown(result: LiveQaEvidenceSummary): string {
   const lines = [
-    `## LLM Chat History live QA evidence`,
+    `## AIChatRecall live QA evidence`,
     ``,
     `Structural result: **${result.structuralPass ? 'PASS' : 'FAIL'}**`,
     `Schema valid: **${result.schemaValid ? 'yes' : 'no'}**`,

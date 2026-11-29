@@ -1,4 +1,4 @@
-# LLM Chat History v0.1 — Known Limitations
+# AIChatRecall v0.1 — Known Limitations
 
 Status: Release-candidate documentation
 Version: 0.1.0

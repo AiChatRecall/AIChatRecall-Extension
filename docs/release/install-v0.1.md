@@ -1,4 +1,4 @@
-# LLM Chat History v0.1 — Install and Update Guide
+# AIChatRecall v0.1 — Install and Update Guide
 
 Status: release-candidate instructions. Do not treat v0.1 as production-approved until the release checklist and authenticated live ChatGPT QA gates are complete.
 
@@ -57,7 +57,7 @@ The values should match.
 3. Enable **Developer mode**.
 4. Choose **Load unpacked**.
 5. Select the extracted folder that directly contains `manifest.json`.
-6. Confirm **LLM Chat History** appears as version `0.1.0`.
+6. Confirm **AIChatRecall** (or **LLM Chat History** in a pre-rebrand artifact) appears as version `0.1.0`.
 7. Open a supported ChatGPT page and confirm the recorder pill appears.
 8. Use the extension toolbar icon to restore the recorder or open the local Library.
 
@@ -68,7 +68,7 @@ The values should match.
 3. Enable **Developer mode**.
 4. Choose **Load unpacked**.
 5. Select the extracted folder that directly contains `manifest.json`.
-6. Confirm **LLM Chat History** appears as version `0.1.0`.
+6. Confirm **AIChatRecall** (or **LLM Chat History** in a pre-rebrand artifact) appears as version `0.1.0`.
 7. Open a supported ChatGPT page and confirm the recorder pill appears.
 
 ## Permissions you should expect
@@ -104,7 +104,7 @@ The browser archive lives under the extension installation's browser storage ori
 2. keep the existing extracted installation folder in place;
 3. replace that folder's extension files with the new release contents rather than choosing a completely unrelated install location;
 4. open `chrome://extensions` or `edge://extensions`;
-5. click **Reload** on the existing LLM Chat History entry;
+5. click **Reload** on the existing AIChatRecall or LLM Chat History entry;
 6. open the Library and verify your existing archive is still present;
 7. confirm the displayed extension version is the expected version.
 

@@ -7,7 +7,7 @@ It is intentionally short. Do not replay all ten manual scenarios unless the smo
 ## Preconditions
 
 - Use the exact unpacked artifact from the green exact-main CI run.
-- Disable older LLM Chat History test builds.
+- Disable older AIChatRecall or LLM Chat History test builds.
 - Use a normal logged-in ChatGPT profile and disposable content.
 - Keep one short screen recording if release evidence is required.
 

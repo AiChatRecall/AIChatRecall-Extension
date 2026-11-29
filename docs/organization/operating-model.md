@@ -1,16 +1,16 @@
 # Organization Integration
 
-AI Chat History uses one canonical owner per type of truth.
+AIChatRecall uses one canonical owner per type of truth.
 
-- Product policy / roadmap / Free vs Pro: https://github.com/aichathistory/aichathistory
+- Product policy / roadmap / Free vs Pro: https://github.com/AiChatRecall/AIChatRecall
 - Executable extension code: this repository
-- Provider contracts / fixtures / compatibility evidence: https://github.com/aichathistory/adapter-lab
-- Current state / blockers / handoffs: https://github.com/aichathistory/Progress-Memory
-- Procedures: https://github.com/aichathistory/Process-and-Workflows
-- Automation: https://github.com/aichathistory/Automation
-- Marketing / ASO / SEO: https://github.com/aichathistory/marketing
-- Website source: https://github.com/aichathistory/website
-- Org GitHub defaults: https://github.com/aichathistory/.github
+- Provider contracts / fixtures / compatibility evidence: https://github.com/AiChatRecall/adapter-lab
+- Current state / blockers / handoffs: https://github.com/AiChatRecall/Progress-Memory
+- Procedures: https://github.com/AiChatRecall/Process-and-Workflows
+- Automation: https://github.com/AiChatRecall/Automation
+- Marketing / ASO / SEO: https://github.com/AiChatRecall/marketing
+- Website source: https://github.com/AiChatRecall/website
+- Org GitHub defaults: https://github.com/AiChatRecall/.github
 
 ## Engineering completion
 

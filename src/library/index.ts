@@ -463,7 +463,7 @@ async function importSelectedFile(file: File): Promise<void> {
     );
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    console.error('[LLM Chat History] JSON import failed', error);
+    console.error('[AIChatRecall] JSON import failed', error);
     setLibraryStatus(`Import failed: ${message}`, true);
   } finally {
     importJson.disabled = false;
@@ -745,7 +745,7 @@ void openArchiveDb()
     return loadRecords();
   })
   .catch((error: unknown) => {
-    console.error('[LLM Chat History] unable to load local archive', error);
+    console.error('[AIChatRecall] unable to load local archive', error);
     count.textContent = 'Archive unavailable';
     title.textContent = 'Unable to open local archive';
     meta.textContent = error instanceof Error ? error.message : String(error);

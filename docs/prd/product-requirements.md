@@ -1,7 +1,7 @@
-# LLM Chat History — Product Requirements
+# AIChatRecall — Product Requirements
 
 Status: Draft v0.1 functional release  
-Working name: **LLM Chat History**  
+Product name: **AIChatRecall**
 Initial platform: Chromium browsers (Chrome/Edge)  
 Initial provider: ChatGPT
 
@@ -9,13 +9,13 @@ Initial provider: ChatGPT
 
 Long AI conversations increasingly contain project history, decisions, research, code, files, operational context and provider-visible work performed while a response is being produced. Provider-native history is useful but is not a reliable independent archive: a user can lose a thread, lose track of which chat contains a decision, encounter provider UI changes, or need to move context between different LLM products.
 
-LLM Chat History should give the user a local, portable, searchable and provider-independent history that is recorded automatically while still giving the user explicit control over what is captured.
+AIChatRecall should give the user a local, portable, searchable and provider-independent history that is recorded automatically while still giving the user explicit control over what is captured.
 
 The archive should preserve not only the final prompt/answer transcript but, when the provider visibly renders it, the useful session context around the answer: visible reasoning summaries, searches, browsing, tool/work steps, progress/status text, interruptions/retries, visible model labels and related provider-visible activity. The product must never pretend it captured hidden/private reasoning that the provider did not render.
 
 ## 2. Product vision
 
-Create a user-controlled archive for conversations and visible session context across AI providers.
+Create a user-controlled personal library for conversations and visible session context across AI providers, helping people revisit ideas, learn from previous chats and build on past work.
 
 The product should eventually support ChatGPT, Claude, Perplexity, Grok, Gemini and other LLM interfaces through isolated provider adapters, while keeping storage, search, export, projects, handoff and sync provider-independent.
 
@@ -578,7 +578,7 @@ Early success is reliability-oriented rather than growth-oriented:
 
 ## 19. Current product decisions
 
-- Working name: **LLM Chat History**.
+- Product name: **AIChatRecall**.
 - Initial form factor: Chrome/Edge extension.
 - Initial provider: ChatGPT.
 - Canonical storage: local structured database/IndexedDB.

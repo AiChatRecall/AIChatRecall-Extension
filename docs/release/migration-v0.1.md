@@ -1,11 +1,11 @@
-# LLM Chat History v0.1 — Migration and Data Compatibility
+# AIChatRecall v0.1 — Migration and Data Compatibility
 
 Status: Release-candidate documentation
 Version: 0.1.0
 
 ## Canonical browser archive
 
-The extension-owned IndexedDB database is named `llm-chat-history`.
+The extension-owned IndexedDB database is named `llm-chat-history`. AIChatRecall retains this database name, existing archive schema identifiers and the legacy `LLM Chat History` filesystem mirror root for compatibility with existing user data.
 
 The current database schema version is **2**.
 

@@ -147,7 +147,7 @@ function scheduleContext(): void {
   queueMicrotask(() => {
     contextScheduled = false;
     void renderConversationContext().catch((error: unknown) => {
-      console.debug('[LLM Chat History] transcript context unavailable', error);
+      console.debug('[AIChatRecall] transcript context unavailable', error);
     });
   });
 }

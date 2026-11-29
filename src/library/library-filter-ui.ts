@@ -415,7 +415,7 @@ function scheduleRefresh(delay = 80): void {
   refreshTimer = setTimeout(() => {
     refreshTimer = null;
     void refreshFilterFacets().catch((error: unknown) => {
-      console.debug('[LLM Chat History] filter facets unavailable', error);
+      console.debug('[AIChatRecall] filter facets unavailable', error);
     });
   }, delay);
 }

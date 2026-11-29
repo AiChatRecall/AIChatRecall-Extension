@@ -1,11 +1,11 @@
-# LLM Chat History v0.1 — Privacy Statement
+# AIChatRecall v0.1 — Privacy Statement
 
 Status: Release-candidate documentation
 Version: 0.1.0
 
 ## Summary
 
-LLM Chat History v0.1 is local-first. Core recording, browsing, search, export, diagnostics and profiling do not require a server account or remote service.
+AIChatRecall v0.1 is local-first. Core recording, browsing, search, export, diagnostics and profiling do not require a server account or remote service.
 
 ## What the extension reads
 

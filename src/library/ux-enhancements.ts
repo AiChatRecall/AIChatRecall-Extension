@@ -217,7 +217,7 @@ async function annotateVisibleModels(): Promise<void> {
       if (label.textContent !== nextText) label.textContent = nextText;
     });
   } catch (error) {
-    console.debug('[LLM Chat History] visible model labels unavailable', error);
+    console.debug('[AIChatRecall] visible model labels unavailable', error);
   }
 }
 

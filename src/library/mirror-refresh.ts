@@ -8,10 +8,10 @@ export async function requestMirrorRefresh(conversationId: string): Promise<void
   try {
     const ack = (await chrome.runtime.sendMessage(message)) as BackgroundAck | undefined;
     if (!ack?.ok) {
-      console.warn('[LLM Chat History] mirror refresh request was not acknowledged', ack?.error);
+      console.warn('[AIChatRecall] mirror refresh request was not acknowledged', ack?.error);
     }
   } catch (error) {
-    console.warn('[LLM Chat History] mirror refresh request failed', error);
+    console.warn('[AIChatRecall] mirror refresh request failed', error);
   }
 }
 

@@ -147,7 +147,7 @@ async function sendRecorderCommand(command: RecorderCommand): Promise<void> {
     await sendRequest(message, true);
   } catch (error) {
     markStorageError();
-    console.warn('[LLM Chat History] recorder command failed after retries', error);
+    console.warn('[AIChatRecall] recorder command failed after retries', error);
     throw error;
   }
 }
@@ -173,7 +173,7 @@ async function sendCheckpoint(name: string, note: string | null): Promise<void> 
     await sendRequest(message, true);
   } catch (error) {
     markStorageError();
-    console.warn('[LLM Chat History] checkpoint persistence failed after retries', error);
+    console.warn('[AIChatRecall] checkpoint persistence failed after retries', error);
     throw error;
   }
 }
@@ -189,7 +189,7 @@ function recordSnapshotProfile(): void {
     itemCount: snapshotRenderedTurnCount
   };
   void recordPerformanceSample(chrome.storage.local, sample).catch((error: unknown) => {
-    console.debug('[LLM Chat History] performance sample unavailable', error);
+    console.debug('[AIChatRecall] performance sample unavailable', error);
   });
 }
 
@@ -236,7 +236,7 @@ function queueObservation(observation: ProviderObservation): Promise<void> {
   const task = sendQueue.then(() => sendRequest(message, observation.type !== 'health'));
   sendQueue = task.catch((error: unknown) => {
     markStorageError();
-    console.warn('[LLM Chat History] observation persistence failed after retries', error);
+    console.warn('[AIChatRecall] observation persistence failed after retries', error);
   });
   return task;
 }

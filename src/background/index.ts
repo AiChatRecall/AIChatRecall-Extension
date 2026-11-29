@@ -323,11 +323,11 @@ async function reportMirrorError(
     detail: error instanceof Error ? error.message : String(error),
     updatedAt: new Date().toISOString()
   };
-  console.warn('[LLM Chat History] optional filesystem mirror failed', error);
+  console.warn('[AIChatRecall] optional filesystem mirror failed', error);
   try {
     await persistMirrorStatus(status);
   } catch (statusError) {
-    console.warn('[LLM Chat History] unable to persist mirror health', statusError);
+    console.warn('[AIChatRecall] unable to persist mirror health', statusError);
   }
 }
 
@@ -367,7 +367,7 @@ async function mirrorAfterCanonicalPersistence(
 }
 
 chrome.runtime.onInstalled.addListener(() => {
-  console.info('[LLM Chat History] extension installed');
+  console.info('[AIChatRecall] extension installed');
 });
 
 chrome.action.onClicked.addListener((tab) => {
@@ -375,7 +375,7 @@ chrome.action.onClicked.addListener((tab) => {
     if (typeof tab.id === 'number' && (await showRecorder(tab.id))) return;
     await openLibrary();
   })().catch((error: unknown) => {
-    console.error('[LLM Chat History] toolbar action failed', error);
+    console.error('[AIChatRecall] toolbar action failed', error);
   });
 });
 
@@ -454,7 +454,7 @@ chrome.runtime.onMessage.addListener((message: unknown, sender, sendResponse) =>
     void mirrorAfterCanonicalPersistence(repository, persistenceMessage);
   })().catch(async (error: unknown) => {
     const text = error instanceof Error ? error.message : String(error);
-    console.error('[LLM Chat History] persistence failure', error);
+    console.error('[AIChatRecall] persistence failure', error);
     await chrome.storage.local.set({
       lastPersistenceError: text,
       lastPersistenceErrorAt: new Date().toISOString()

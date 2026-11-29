@@ -1,4 +1,4 @@
-# LLM Chat History v0.1 — Release Checklist
+# AIChatRecall v0.1 — Release Checklist
 
 Status: **BLOCKED — authenticated live validation required**
 Target version: 0.1.0

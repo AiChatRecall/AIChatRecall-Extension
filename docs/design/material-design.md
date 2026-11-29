@@ -1,4 +1,4 @@
-# LLM Chat History — Material Design UI Brief
+# AIChatRecall — Material Design UI Brief
 
 Status: Initial UI/UX direction v0.1  
 Foundation: Google Material Design / Material 3
@@ -45,7 +45,7 @@ Expanded example:
 
 ```text
 ┌───────────────────────────────┐
-│ LLM Chat History         —  × │
+│ AIChatRecall         —  × │
 │ ● Recording                   │
 │                               │
 │ Shopify Rebuild               │

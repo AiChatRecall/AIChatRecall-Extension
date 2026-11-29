@@ -159,7 +159,7 @@ async function renderCheckpoints(): Promise<void> {
     if (sequence !== renderSequence || selectedConversationId() !== conversationId) return;
     for (const checkpoint of checkpoints) placeMarker(checkpoint, marker(checkpoint));
   } catch (error) {
-    console.error('[LLM Chat History] checkpoint timeline failed', error);
+    console.error('[AIChatRecall] checkpoint timeline failed', error);
   }
 }
 

@@ -2,7 +2,7 @@
 
 Provider DOM is an external, versionless contract.
 
-Executable adapters live under `src/providers/` in this repository. Structural evidence, sanitized fixtures and compatibility status live in `aichathistory/adapter-lab`.
+Executable adapters live under `src/providers/` in this repository. Structural evidence, sanitized fixtures and compatibility status live in `AiChatRecall/adapter-lab`.
 
 The preferred model is:
 

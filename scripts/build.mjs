@@ -56,7 +56,7 @@ const buildOptions = {
 if (watch) {
   const ctx = await context(buildOptions);
   await ctx.watch();
-  console.log('LLM Chat History: watching extension sources...');
+  console.log('AIChatRecall: watching extension sources...');
 } else {
   await build(buildOptions);
 }

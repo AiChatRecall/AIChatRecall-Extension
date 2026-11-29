@@ -281,7 +281,7 @@ function scheduleRefresh(delay = 80): void {
   refreshTimer = setTimeout(() => {
     refreshTimer = null;
     void loadNavigationData().catch((error: unknown) => {
-      console.debug('[LLM Chat History] navigation facets unavailable', error);
+      console.debug('[AIChatRecall] navigation facets unavailable', error);
     });
   }, delay);
 }

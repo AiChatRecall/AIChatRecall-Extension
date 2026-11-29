@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Local-first browser extension for recording and organizing LLM conversations.",
+  "description": "AIChatRecall: local-first browser extension for saving, searching and revisiting AI conversations.",
   "scripts": {
     "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\"",
     "build": "node scripts/build.mjs",

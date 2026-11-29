@@ -8,7 +8,7 @@ The default release path is now the automated Chromium Scenario 1–10 gate in `
 
 When this comprehensive checklist is invoked, use the exact unpacked artifact produced by the current green exact-main CI run. Record the commit SHA, CI run, artifact digest, Chrome/Edge version, OS, test date/time and tester.
 
-Install using **Load unpacked** after extracting that exact CI artifact. Disable older LLM Chat History test builds so only one recorder is active.
+Install using **Load unpacked** after extracting that exact CI artifact. Disable older AIChatRecall or LLM Chat History test builds so only one recorder is active.
 
 If live QA causes a runtime code change, the changed behavior must be retested on the newly gated candidate before release approval.
 

@@ -201,7 +201,7 @@ async function refreshVisibleActivity(): Promise<void> {
       renderActivitySection(card, message.visibleActivities ?? []);
     });
   } catch (error) {
-    console.debug('[LLM Chat History] visible activity unavailable in Library', error);
+    console.debug('[AIChatRecall] visible activity unavailable in Library', error);
   }
 }
 

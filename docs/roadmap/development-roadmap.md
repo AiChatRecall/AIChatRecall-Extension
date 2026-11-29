@@ -1,4 +1,4 @@
-# LLM Chat History — Development Roadmap
+# AIChatRecall — Development Roadmap
 
 Status: Active v0.1 functional release  
 Primary target: Chrome/Edge  

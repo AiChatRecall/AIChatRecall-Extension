@@ -1,4 +1,4 @@
-# LLM Chat History — Architecture
+# AIChatRecall — Architecture
 
 Status: Initial architecture proposal v0.1
 
